@@ -1,0 +1,78 @@
+/* src/components/tasks/FilterBar.css */
+
+.filter-bar {
+  display: flex; gap: 10px;
+  align-items: center; flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.search-wrapper {
+  flex: 1; min-width: 220px;
+  position: relative; display: flex; align-items: center;
+}
+
+.search-icon {
+  position: absolute; left: 13px;
+  color: #94a3b8; pointer-events: none;
+}
+
+.filter-search {
+  width: 100%;
+  padding: 11px 14px 11px 38px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 14px; color: #0f172a;
+  background: #ffffff; outline: none;
+  transition: all 0.2s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.filter-search:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.1);
+}
+
+.filter-search::placeholder { color: #94a3b8; }
+
+.filter-select-wrapper {
+  position: relative; display: flex; align-items: center;
+}
+
+.select-icon {
+  position: absolute; left: 12px;
+  color: #94a3b8; pointer-events: none; z-index: 1;
+}
+
+.filter-select {
+  padding: 11px 14px 11px 34px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 13px; font-weight: 500;
+  color: #334155; background: #ffffff; outline: none;
+  cursor: pointer; transition: all 0.2s;
+  appearance: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  min-width: 148px;
+}
+
+.filter-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.1);
+}
+
+.btn-add-task {
+  display: flex; align-items: center; gap: 7px;
+  padding: 11px 18px;
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  color: white; border: none; border-radius: 12px;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+  white-space: nowrap; transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(99,102,241,0.3);
+}
+
+.btn-add-task:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(99,102,241,0.4);
+}
+
+.btn-add-task:active { transform: scale(0.98); }

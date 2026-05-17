@@ -1,0 +1,100 @@
+/* src/pages/Dashboard.css */
+
+.dashboard {
+  display: flex; min-height: 100vh;
+  background: #f8fafc;
+}
+
+.dashboard-main {
+  flex: 1; padding: 36px 40px;
+  overflow-y: auto; max-width: 100%;
+}
+
+.dashboard-header {
+  display: flex; align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px; flex-wrap: wrap; gap: 20px;
+}
+
+.dashboard-title {
+  font-size: 28px; font-weight: 800;
+  color: #0f172a; letter-spacing: -0.5px;
+}
+
+.dashboard-subtitle {
+  font-size: 14px; color: #94a3b8;
+  margin-top: 4px; font-weight: 500;
+}
+
+/* Circular progress ring */
+.progress-ring-wrapper {
+  display: flex; align-items: center; gap: 14px;
+}
+
+.progress-ring-container {
+  position: relative; width: 56px; height: 56px;
+}
+
+.progress-ring-svg {
+  transform: rotate(-90deg);
+  width: 56px; height: 56px;
+}
+
+.progress-ring-bg {
+  fill: none; stroke: #e2e8f0; stroke-width: 4;
+}
+
+.progress-ring-fill {
+  fill: none; stroke: #6366f1; stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: var(--dash-array, 138);
+  stroke-dashoffset: var(--dash-offset, 138);
+  transition: stroke-dashoffset 0.6s ease;
+}
+
+.progress-ring-text {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700; color: #6366f1;
+}
+
+.progress-ring-info { display: flex; flex-direction: column; }
+
+.progress-ring-label {
+  font-size: 14px; font-weight: 700; color: #0f172a;
+}
+
+.progress-ring-sub {
+  font-size: 12px; color: #94a3b8; margin-top: 2px;
+}
+
+/* Stats row */
+.stats-row {
+  display: flex; gap: 14px; margin-bottom: 28px; flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #ffffff; border: 1px solid #f1f5f9;
+  border-radius: 14px; padding: 16px 20px;
+  flex: 1; min-width: 110px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.stat-num {
+  font-size: 24px; font-weight: 800; color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+.stat-label {
+  font-size: 12px; color: #94a3b8;
+  font-weight: 500; margin-top: 2px;
+}
+
+.stat-card.stat-pending .stat-num   { color: #f59e0b; }
+.stat-card.stat-progress .stat-num  { color: #6366f1; }
+.stat-card.stat-completed .stat-num { color: #10b981; }
+
+@media (max-width: 768px) {
+  .dashboard { flex-direction: column; }
+  .dashboard-main { padding: 20px; }
+}

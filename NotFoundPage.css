@@ -1,0 +1,41 @@
+/* src/pages/NotFoundPage.css */
+
+.notfound-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f6fa;
+  padding: 20px;
+}
+
+.notfound-box {
+  text-align: center;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 48px 40px;
+  border: 1px solid #e8e8f0;
+  max-width: 400px;
+  width: 100%;
+}
+
+.notfound-code {
+  font-size: 72px;
+  font-weight: 800;
+  color: #4f46e5;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.notfound-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.notfound-sub {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
